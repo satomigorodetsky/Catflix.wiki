@@ -1,26 +1,26 @@
 Catflix, a Netflix clone, is a streaming media application that allows users to enjoy cats videos. 
 
-1. Hosting on Heroku 
+### 1. Hosting on Heroku
 
-2. New account creation, login, and guest/demo login
+### 2. New account creation, login, and guest/demo login
   * Users can sign up, sign in, log out
   * Users can use a demo login to try the website
 
-3. Display videos
+### 3. Display videos
   * Logged in users can view videos
   * A large video will be played at the top of the screen
   * Users will be able to turn on/off video sound and rewind/skip video by 15 seconds
 
-4. Genres 
+### 4. Genres
   * Logged in users can view videos based on a specific genre 
   * Videos will be separated by genre type
 
-5. Search 
+### 5. Search
   * Logged in users can search videos based on a specific genre, and cat's breed
   * Results of the search will be displayed, then users can click and view them
 
-6. MyList 
+### 6. MyList
   * Logged in users can make lists of videos they like 
   * Each video has an option to add/delete to/from the list
 
-7. Production README
+### 7. Production README
