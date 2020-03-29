@@ -56,8 +56,8 @@
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
 1. Indexed 
-* on list_id (foreign key)
-* on video_id (foreign key)
+* on list_id, foreign key
+* on video_id, (foreign key
 2. Associations 
 * belongs to a video 
 * belongs to a list
@@ -66,13 +66,19 @@
 |  column name  |   data type   |        details        |
 | ------- | --------- | ------- |
 |  id           |    integer    | not null, primary key |
-|  title  | string  | not null, indexed |
+|  genre_id  | integer  | not null |
+|  title  | string  | not null, indexed, unique |
 |  description  | text | not null |
-|  video_url  | string  | not null, indexed |
+|  video_url  | string  | not null, unique |
 |  duration  | integer  | not null |
-|  video_rank  | integer  | |
+|  year  | integer  | not null |
+|  views | integer  | not null |
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
-
-* video can have video_rank based on how many times the video was clicked 
-* 
+1. Indexed 
+* on title, unique: true
+* on video_url, unique: true 
+* on genre_id, foreign_key
+2. Associations 
+* a video has many views 
+* has many genres  
