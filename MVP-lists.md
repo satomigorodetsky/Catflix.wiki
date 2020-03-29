@@ -1,5 +1,7 @@
 Catflix, a Netflix clone, is a streaming media application that allows users to enjoy cats videos. 
 
+# MVP List
+
 ### 1. Hosting on Heroku
 
 ### 2. New account creation, login, and guest/demo login
