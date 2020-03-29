@@ -16,7 +16,7 @@ Catflix, a Netflix clone, is a streaming media application that allows users to 
   * Videos will be separated by genre type
 
 ### 5. Search
-  * Logged in users can search videos based on a specific genre, and cat's breed
+  * Logged in users can search videos based on a specific genre, title, and cat's breed
   * Results of the search will be displayed, then users can click and view them
 
 ### 6. MyList
@@ -24,3 +24,8 @@ Catflix, a Netflix clone, is a streaming media application that allows users to 
   * Each video has an option to add/delete to/from the list
 
 ### 7. Production README
+
+### 8. Profile (BONUS) 
+   * Users can create multiple profiles per account
+   * Each profile can have its own myList 
+   * Users can create/update/delete profiles 
