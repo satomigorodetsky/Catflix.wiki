@@ -66,7 +66,7 @@
 |  column name  |   data type   |        details        |
 | ------- | --------- | ------- |
 |  id           |    integer    | not null, primary key |
-|  genre_id  | integer  | not null |
+|  genre_id  | integer  | not null, indexed |
 |  title  | string  | not null, indexed, unique |
 |  description  | text | not null |
 |  video_url  | string  | not null, unique |
@@ -82,3 +82,30 @@
 2. Associations 
 * a video has many views 
 * has many genres  
+
+## ```Genres```
+|  column name  |   data type   |        details        |
+| ------- | --------- | ------- |
+|  id           |    integer    | not null, primary key |
+|  name  | string  | not null |
+|  created_at  | datetime  | not null |
+|  updated_at  | datetime  | not null |
+1. Indexed
+* N/A
+2. Associations 
+* has many videos
+
+## ```Video_Genres (JOIN TABLE)```
+|  column name  |   data type   |        details        |
+| ------- | --------- | ------- |
+|  id           |    integer    | not null, primary key |
+|  video_id | integer  | not null, indexed |
+|  genre_id | integer  | not null, indexed |
+|  created_at  | datetime  | not null |
+|  updated_at  | datetime  | not null |
+1. Indexed
+* on video_id, foreign key 
+* on genre_id, foreign key 
+2. Associations 
+* belongs to video
+* belongs to genre  
