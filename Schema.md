@@ -42,7 +42,7 @@
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
 1. Indexed
-* on profile_id (foreign key)
+* on profile_id, foreign key
 2. Associations 
 * belongs to a profile 
 * has many list items
