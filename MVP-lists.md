@@ -11,7 +11,6 @@ Catflix, a Netflix clone, is a streaming media application that allows users to 
 ### 3. Display videos
   * Logged in users can view videos
   * A large video will be played at the top of the screen
-  * Users will be able to turn on/off video sound and rewind/skip video by 15 seconds
   * Show users top 10 videos on index page
 
 ### 4. Genres
@@ -32,3 +31,6 @@ Catflix, a Netflix clone, is a streaming media application that allows users to 
    * Users can create multiple profiles per account
    * Each profile can have its own myList 
    * Users can create/update/delete profiles 
+
+### 9. Additional feature to Video (BONUS)
+   * Users will be able to turn on/off video sound and rewind/skip video by 15 seconds
