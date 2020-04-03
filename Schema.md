@@ -10,10 +10,7 @@
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
 
-1. Indexed
-* on email, unique: true
-* on session_token, unique: true 
-2. Associations 
+Associations 
 * has many profiles 
 
 ## ```Profiles``` 
@@ -27,9 +24,7 @@
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
 
-1. Indexed
-* on user_id, foreign key
-2. Associations 
+Associations 
 * belongs to a user 
 * has one list
 
@@ -41,9 +36,8 @@
 |  profile_id | string  | not null, indexed, foreign key |
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
-1. Indexed
-* on profile_id, foreign key
-2. Associations 
+
+Associations 
 * belongs to a profile 
 * has many list items
 
@@ -55,10 +49,8 @@
 |  video_id | integer  | not null, indexed, unique |
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
-1. Indexed 
-* on list_id, foreign key
-* on video_id, (foreign key
-2. Associations 
+
+ Associations 
 * belongs to a video 
 * belongs to a list
 
@@ -75,11 +67,8 @@
 |  views | integer  | not null |
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
-1. Indexed 
-* on title, unique: true
-* on video_url, unique: true 
-* on genre_id, foreign_key
-2. Associations 
+
+ Associations 
 * a video has many views 
 * has many genres  
 
@@ -90,9 +79,8 @@
 |  name  | string  | not null |
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
-1. Indexed
-* N/A
-2. Associations 
+
+Associations 
 * has many videos
 
 ## ```Video_Genres (JOIN TABLE)```
@@ -103,9 +91,7 @@
 |  genre_id | integer  | not null, indexed |
 |  created_at  | datetime  | not null |
 |  updated_at  | datetime  | not null |
-1. Indexed
-* on video_id, foreign key 
-* on genre_id, foreign key 
-2. Associations 
+
+Associations 
 * belongs to video
 * belongs to genre  
