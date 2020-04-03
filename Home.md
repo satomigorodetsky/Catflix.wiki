@@ -6,3 +6,5 @@ Welcome to the Catflix wiki!
 *  [Schema](https://github.com/Sokada101/Catflix/wiki/Schema)
 *  [Sample State](https://github.com/Sokada101/Catflix/wiki/Sample-State)
 *  [Backend Routes](https://github.com/Sokada101/Catflix/wiki/Backend-Routes)
+*  [Frontend Routes](https://github.com/Sokada101/Catflix/wiki/Frontend-Routes)
+
