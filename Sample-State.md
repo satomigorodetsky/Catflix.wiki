@@ -25,36 +25,36 @@
            genreIds: [1,2,3]
         },
         genres : {
-           1: { {
-        id: 1,
-        name: "action",
-        videoIds: [2,3]
-      },
-      2: {
-        id: 2,
-        name: "adventure",
-        videoIds: [1,2]
-      },
-      3: {
-        id: 3,
-        name: "comedy",
-        videoIds: [3]
-      },
-      4: {
-        id: 4,
-        name: "thriller"
-        videoIds: []
-      },
-      5: {
-        id: 5,
-        name: "romance",
-        videoIds: [1,2,3]
-        },
-      6: {
-        id: 6,
-        name: "sci-fi",
-        videoIds: [1,2,3]
-        },
+           1: {
+           id: 1,
+           name: "action",
+           videoIds: [2,3]
+           },
+           2: {
+           id: 2,
+           name: "adventure",
+           videoIds: [1,2]
+           },
+           3: {
+            id: 3,
+            name: "comedy",
+            videoIds: [3]
+           },
+           4: {
+            id: 4,
+            name: "thriller"
+            videoIds: []
+           },
+           5: {
+            id: 5,
+            name: "romance",
+            videoIds: [1,2,3]
+           },
+           6: {
+            id: 6,
+            name: "sci-fi",
+            videoIds: [1,2,3]
+            },
       }
       profiles: 
             1: {
