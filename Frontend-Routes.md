@@ -8,7 +8,8 @@
 
 The following routes, defined in App, will render components between ```NavBar``` and ```Footer```
 
-
+ * ```/```
+   * WelcomePage
  * ```/login```
     * SessionForm
  * ```/signup```
