@@ -58,10 +58,9 @@ Associations
 |  column name  |   data type   |        details        |
 | ------- | --------- | ------- |
 |  id           |    integer    | not null, primary key |
-|  genre_id  | integer  | not null, indexed |
+|  video_type  | string  | not null, indexed |
 |  title  | string  | not null, indexed, unique |
 |  description  | text | not null |
-|  video_url  | string  | not null, unique |
 |  duration  | integer  | not null |
 |  year  | integer  | not null |
 |  views | integer  | not null |
@@ -70,7 +69,7 @@ Associations
 
  Associations 
 * a video has many views 
-* has many genres  
+* has many genres 
 
 ## ```Genres```
 |  column name  |   data type   |        details        |
