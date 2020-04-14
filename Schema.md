@@ -60,6 +60,7 @@ Associations
 |  id           |    integer    | not null, primary key |
 |  video_type  | string  | not null, indexed |
 |  title  | string  | not null, indexed, unique |
+|  genre  | string | not null, indexed |
 |  description  | text | not null |
 |  duration  | integer  | not null |
 |  year  | integer  | not null |
